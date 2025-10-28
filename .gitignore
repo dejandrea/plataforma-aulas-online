@@ -1,0 +1,62 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Exclui a pasta de dependências (muito grande e recriada via npm install)
+/node_modules
+
+# Arquivos de Build/Distribuição (gerados pelo Vite)
+# Isso garante que apenas o código-fonte esteja no repositório.
+/dist
+/build
+/out
+
+# Variáveis de Ambiente e Arquivos de Configuração Local
+# ESTE É O ITEM MAIS IMPORTANTE DE SEGURANÇA!
+.env
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDEs e Editores
+# Exclui arquivos de configuração gerados por IDEs comuns
+.vscode/        # (Opcional, se não quiser compartilhar configurações)
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Thumbnails do Mac (macOS)
+.DS_Store
+
+# Arquivos de Cache do TypeScript/JS
+*.tsbuildinfo
+*.js.map
